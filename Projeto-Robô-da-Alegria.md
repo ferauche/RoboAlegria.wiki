@@ -4,3 +4,5 @@ A tecnologia pode ser utilizada não só para automatizar tarefas, mas tambpem p
 
 Este projeto possui apoio da ASEBS (http://www.asebs.org/).
 
+![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xft1/v/t1.0-9/12507206_10208480110863097_2133472208251468725_n.jpg?oh=1c6cdf8656dd6f053fb01aa22390c981&oe=57093332)
+
