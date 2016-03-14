@@ -1,4 +1,4 @@
-# ## Projeto Robô da Alegria
+# Projeto Robô da Alegria
 
 O projeto Robô da Alegria é uma iniciativa de desenvolvedores de software, e amantes de tecnologia em geral que tem com objetivo principal o compartilhamento do conhecimento, e o fomento à inovação tecnológica unidos para auxiliar ONGs que realizam trabalhos semelhantes aos dos Drs. da Alegria. 
 
