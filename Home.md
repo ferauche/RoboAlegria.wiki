@@ -10,6 +10,6 @@ Este projeto possui apoio da ASEBS (http://www.asebs.org/).
 
 # Primeiro Layout do Robô
 
-![](https://www.facebook.com/photo.php?fbid=10153559673842637&set=gm.568232826686368&type=3&theater)
+![](https://drive.google.com/file/d/0B9jdiHbCu9sASFRuRU1QYXFjTWc/view?usp=sharing)
 
 
