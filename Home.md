@@ -8,8 +8,4 @@ Este projeto possui apoio da ASEBS (http://www.asebs.org/).
 
 ![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xft1/v/t1.0-9/12507206_10208480110863097_2133472208251468725_n.jpg?oh=1c6cdf8656dd6f053fb01aa22390c981&oe=57093332)
 
-# Primeiro Layout do Robô
-
-![](https://drive.google.com/file/d/0B9jdiHbCu9sASFRuRU1QYXFjTWc/view?usp=sharing)
-
 
