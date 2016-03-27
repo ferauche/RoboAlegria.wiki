@@ -26,23 +26,24 @@ Depois abrir o arquivo ./RoboAlegria/arduino/olhos/olhos.ino
 
 As representações dos olhos foram colocadas em matrizes de bytes:
 
-`byte neutral[8] = {B01111110,
-                   B11111111,
-                   B11111111,
-                   B11100111,
-                   B11100111,
-                   B11111111,
-                   B11111111,
-                   B01111110};`
+    `byte neutral[8] = {B01111110,
+                        B11111111,
+                        B11111111,
+                        B11100111,
+                        B11100111,
+                        B11111111,
+                        B11111111,
+                        B01111110};
 
 A função **display(byte data[])** que recebe como parâmetro a matriz de uma representação, e faz a matriz acender:
 
-`void display(byte data[]) {
-          for(int i=0;i<8;i++) {
-              lc.setColumn(0,i,data[i]);
-              lc.setColumn(1,i,data[i]);
-          }
-}`
+    void display(byte data[]) {
+        for(int i=0;i<8;i++) {
+            lc.setColumn(0,i,data[i]);
+            lc.setColumn(1,i,data[i]);
+        }
+    }
+
 
 Aparência de como fica o resultado final
 
