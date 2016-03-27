@@ -5,7 +5,11 @@ Foi criada uma pequena aplicação com o MIT AppInventor para testar a comunica�
 
 Basta realizar o download do arquivo .aia, e abrir no MIT AppInventor (appinventor.mit.edu)
 
+![](https://github.com/ferauche/RoboAlegria/blob/master/images/pgm_aia.jpeg)
+
 A aplicação possui um botão para realizar a conexão Bluetooth, e 4 botões para testar as funcionalidades (Alegre, Triste, Levantar o Braço e Abaixar o Braço)
+
+![](https://github.com/ferauche/RoboAlegria/blob/master/images/layout_aia.jpeg)
 
 ### Arduino
 As funções atuais do Arduino permitem comandar os olhos de maneira stand alone, sem receber os comandos via BlueTooth.
@@ -39,3 +43,7 @@ A função **display(byte data[])** que recebe como parâmetro a matriz de uma r
               lc.setColumn(1,i,data[i]);
           }
 }`
+
+Aparência de como fica o resultado final
+
+![](https://github.com/ferauche/RoboAlegria/blob/master/images/robot_eye.jpg)
