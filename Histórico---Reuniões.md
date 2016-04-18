@@ -14,7 +14,7 @@
 * Matriz de Led da face feita, integração com os servos motores dos braços e comunicação via Bluetooth (HC-06) testados com sucesso
 * Definido como meta para 2016 que o Robô será usado como um "fantoche", recebendo informações (audio, video e controle da face e braços) de um programa desktop ou mobile via Wi-Fi para um tablet do robô que ira receber os comandos e enviar via Bluetooh para o Arduino.
 * Lista de componentes utilizados:
-** 1x Arduino Uno
-** 5x Matriz de Leds max7219
-** 1x Módulo Bluetooth HC-06
-** 2x Servos 9g SG-90
+ - 1x Arduino Uno
+ - 5x Matriz de Leds max7219
+ - 1x Módulo Bluetooth HC-06
+ - 2x Servos 9g SG-90
