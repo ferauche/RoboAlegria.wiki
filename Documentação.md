@@ -45,7 +45,7 @@ A função **display(byte data[])** que recebe como parâmetro a matriz de uma r
     }
 
 
-Aparência de como fica o resultado final
+Aparência de como fica o resultado final ligando somente os olhos
 
 ![](https://github.com/ferauche/RoboAlegria/blob/master/images/robot_eye.jpg)
 
@@ -54,6 +54,10 @@ Foi utilizado um módulo Bluetooth HC-06 para fazer a comunicação do Arduino c
 
 
 #### Lista de Componentes
+* 1x Arduino Uno
+* 5x Matriz de Leds max7219
+* 1x Módulo Bluetooth HC-06
+* 2x Servos 9g SG-90
 
 #### Esquema de ligações 
 
