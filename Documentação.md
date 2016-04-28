@@ -53,7 +53,7 @@ O Robô possui também a utilização de dois servos motores para simularem dois
 Foi utilizado um módulo Bluetooth HC-06 para fazer a comunicação do Arduino com o Android.
 
 
-**Lista de Componentens **
+#### Lista de Componentes
 
 #### Esquema de ligações 
 
