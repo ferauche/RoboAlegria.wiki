@@ -48,3 +48,13 @@ A função **display(byte data[])** que recebe como parâmetro a matriz de uma r
 Aparência de como fica o resultado final
 
 ![](https://github.com/ferauche/RoboAlegria/blob/master/images/robot_eye.jpg)
+
+O Robô possui também a utilização de dois servos motores para simularem dois braços. 
+Foi utilizado um módulo Bluetooth HC-06 para fazer a comunicação do Arduino com o Android.
+
+
+**Lista de Componentens **
+
+#### Esquema de ligações 
+
+![](https://cloud.githubusercontent.com/assets/18287667/14768930/013e02d0-0a24-11e6-96e4-ad4b586fff65.png)
