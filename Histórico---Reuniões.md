@@ -18,3 +18,15 @@
  - 5x Matriz de Leds max7219
  - 1x Módulo Bluetooth HC-06
  - 2x Servos 9g SG-90
+
+11/06 - Reunião no SESC Santos, às 14h - Decisão de criar um Shield para o Arduino
+* Shield iniciado para diminuir as conexões dos componentes com "jumpers", utilizando o módulo HC-06.
+* Iniciadas tentativas de utilização do módulo Wifi ESP-8266
+* Iniciadas confecção de esqueleto em acrílico
+
+09/07 - Reunião no SESC Santos, às 14h - Montagem do esqueleto
+* Shield utilizando wifi já confeccionado e testado
+* Esqueleto em acrílico montado com os braços, e utilizando 4 servos 9g SG-90
+* Tentativa de montagem da cabeça ao esqueleto fracassada
+
+Pŕóxima reunião - 13/08 - Montagem e teste do esqueleto e face, e preparativos para evento OneDay
