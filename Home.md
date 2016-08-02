@@ -13,5 +13,5 @@ Este projeto possui apoio da ASEBS (http://www.asebs.org/).
 ![](https://github.com/ferauche/RoboAlegria/blob/master/images/layout.jpg?raw=true)
 
 # Outros links do projeto
-[Facebook](https://www.facebook.com/robodaalegria/)
-[Hackaday](https://hackaday.io/project/12873-rob-da-alegria-joy-robot)
+* [Facebook](https://www.facebook.com/robodaalegria/)
+* [Hackaday](https://hackaday.io/project/12873-rob-da-alegria-joy-robot)
